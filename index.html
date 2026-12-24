@@ -1605,7 +1605,7 @@
             const format = parseInt(document.getElementById('report-format').value);
             const year = parseInt(document.getElementById('report-year').value);
             const month = parseInt(document.getElementById('report-month').value);
-            const fday = document.getElementById('f-day-${format}');
+            const fday = document.getElementById(`f-day-${format}`);
             const day = fday.value;
 
             if (format === 1) {
